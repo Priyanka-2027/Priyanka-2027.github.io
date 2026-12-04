@@ -6,10 +6,10 @@ A personal developer portfolio built with vanilla HTML, CSS, and JavaScript. Fea
 
 ## About
 
-Hi, I'm **Priyanka Jakkampudi**, a 3rd-year B.Tech Computer Science student at SRM University. Passionate about Full Stack Development, AI/ML, and building real-world applications. Currently open to software engineering internships.
+Hi, I'm **Priyanka Jakkampudi**, a 4th-year B.Tech Computer Science student at SRM University. Passionate about Full Stack Development, AI/ML, and building real-world applications. Currently open to software engineering internships.
 
-- 250+ DSA problems solved on LeetCode
-- 6+ real-world projects built
+- 500+ DSA problems solved across LeetCode (350+) and GeeksforGeeks (150+)
+- 10+ real-world projects built
 - 5+ professional certifications
 - Participated in multiple hackathons
 
@@ -39,12 +39,15 @@ Developed a full-stack pet adoption platform using React, TypeScript, and Tailwi
 
 | # | Project | Description | Tech | Links |
 |---|---|---|---|---|
-| 01 | **InsightX AI** | Deep learning platform detecting medical abnormalities from MRI, X-ray, and CT scans with 98% accuracy | TensorFlow, PyTorch, Flask | [Live](https://chanu716.github.io/InsightX/) · [Code](https://github.com/Priyanka-2027/InsightX) |
-| 02 | **AP EAMCET College Predictor** | College prediction system analyzing 1000+ rank scenarios with JWT-secured dashboard | React, Node.js, MongoDB | [Code](https://github.com/Priyanka-2027/Eamcet_college_predictor) |
-| 03 | **PawMatch** | Full-stack pet adoption platform with real-time updates and advanced filtering | React, TypeScript, Supabase | [Code](https://github.com/Priyanka-2027/Pet-Adoption-Platform) |
-| 04 | **Travellora** | Interactive travel planning platform with Leaflet maps and real-time booking | React, Leaflet, Tailwind | [Code](https://github.com/Priyanka-2027/Travellora-trip_planner_app-) |
-| 05 | **Financial Fraud Detection** | ML system achieving 99.8% accuracy using Random Forest with FastAPI backend | Python, FastAPI, Scikit-learn | [Code](https://github.com/Priyanka-2027/Fraud_detecion_using_RandomForest) |
-| 06 | **Career Reboot AI** | AI-powered career platform for women with skill gap analysis and mentor matching | React, TypeScript, Tailwind | [Code](https://github.com/Priyanka-2027/career-reboot-ai) |
+| 01 | **STRIVE** | Safety-aware routing platform using crash data, weather, and explainable ML to assess road risk | Next.js, FastAPI, XGBoost, SHAP | [Live](https://strive-mocha.vercel.app/) · [Code](https://github.com/Priyanka-2027/STRIVE) |
+| 02 | **Customer Support Chatbot** | RAG-based support assistant grounded in uploaded documents with Gemini | React, FastAPI, Gemini, FAISS/Pinecone | [Code](https://github.com/Priyanka-2027/customer-support-chatbot) |
+| 03 | **Hironix HRM** | Dual-theme workforce management platform with role-based employee, manager, and admin experiences | React, Node.js, MongoDB, Tailwind | [Live](https://hironix.netlify.app/) · [Code](https://github.com/Priyanka-2027/HRM-WEB-TOOL) |
+| 04 | **InsightX AI** | Deep learning platform detecting medical abnormalities from MRI, X-ray, and CT scans with 98% accuracy | TensorFlow, PyTorch, Flask | [Live](https://chanu716.github.io/InsightX/) · [Code](https://github.com/Priyanka-2027/InsightX) |
+| 05 | **AP EAMCET College Predictor** | College prediction system analyzing 1000+ rank scenarios with JWT-secured dashboard | React, Node.js, MongoDB | [Code](https://github.com/Priyanka-2027/Eamcet_college_predictor) |
+| 06 | **PawMatch** | Full-stack pet adoption platform with real-time updates and advanced filtering | React, TypeScript, Supabase | [Code](https://github.com/Priyanka-2027/Pet-Adoption-Platform) |
+| 07 | **Travellora** | Interactive travel planning platform with Leaflet maps and real-time booking | React, Leaflet, Tailwind | [Code](https://github.com/Priyanka-2027/Travellora-trip_planner_app-) |
+| 08 | **Financial Fraud Detection** | ML system achieving 99.8% accuracy using Random Forest with FastAPI backend | Python, FastAPI, Scikit-learn | [Code](https://github.com/Priyanka-2027/Fraud_detecion_using_RandomForest) |
+| 09 | **Career Reboot AI** | AI-powered career platform for women with skill gap analysis and mentor matching | React, TypeScript, Tailwind | [Code](https://github.com/Priyanka-2027/career-reboot-ai) |
 
 ---
 

@@ -6,7 +6,7 @@
     <meta name="description" content="Portfolio of Priyanka Jakkampudi - B.Tech CSE Student at SRM University, Full Stack Developer">
     <meta name="theme-color" content="#0a0f25">
     <title>Priyanka Jakkampudi | Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=20261204-2">
 </head>
 <body>
     <!-- Global Starfield Canvas - Fixed Background -->
@@ -50,7 +50,7 @@
                         <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
                     </svg>
                 </button>
-                <a href="resume.pdf" class="nav-resume-btn" id="openResume" target="_blank">
+                <a href="resume.pdf?v=20261204-2" class="nav-resume-btn" id="openResume" target="_blank">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                         <polyline points="14,2 14,8 20,8"></polyline>
@@ -82,7 +82,7 @@
                 </p>
                 <div class="hero-buttons">
                     <a href="#projects" class="btn-primary">View Projects</a>
-                    <a href="resume.pdf" class="btn-secondary" target="_blank">Open Resume</a>
+                    <a href="resume.pdf?v=20261204-2" class="btn-secondary" target="_blank">Open Resume</a>
                     <a href="#contact" class="btn-secondary">Get In Touch</a>
                 </div>
             </div>
@@ -96,9 +96,11 @@
             <div class="about-content">
                 <div class="about-image">
                     <div class="profile-card-enhanced">
-                        <div class="profile-initials">PJ</div>
+                        <div class="profile-photo-frame">
+                            <img class="profile-photo" src="priyanka-campus.jpeg" alt="Priyanka Jakkampudi in a blue shirt outdoors on campus">
+                        </div>
                         <h3 class="profile-name">Priyanka Jakkampudi</h3>
-                        <p class="profile-role">Full Stack Developer</p>
+                        <p class="profile-role">Aspiring Software Engineer</p>
                         <div class="profile-status">
                             <span class="status-dot"></span> Open to Work
                         </div>
@@ -106,7 +108,7 @@
                 </div>
                 <div class="about-divider"></div>
                 <div class="about-text">
-                    <p>I'm <strong>Priyanka</strong>, a 3rd year Computer Science student passionate about <span class="highlight-text">Full Stack Development</span>, <span class="highlight-text">Software Engineering</span>, and <span class="highlight-text">AI/ML</span>. I enjoy building real-world applications, solving complex problems with clean code, and participating in hackathons to challenge my skills.</p>
+                    <p>I'm <strong>Priyanka</strong>, a 4th-year Computer Science student passionate about <span class="highlight-text">Full Stack Development</span>, <span class="highlight-text">Software Engineering</span>, and <span class="highlight-text">AI/ML</span>. I enjoy building real-world applications, solving complex problems with clean code, and participating in hackathons to challenge my skills.</p>
 
                     <div class="about-quick-facts">
                         <div class="quick-fact">
@@ -119,11 +121,11 @@
                         </div>
                         <div class="quick-fact">
                             <span class="qf-dot"></span>
-                            Solved 250+ DSA Problems on LeetCode
+                            Solved 500+ DSA Problems: 350+ LeetCode, 150+ GeeksforGeeks
                         </div>
                         <div class="quick-fact">
                             <span class="qf-dot"></span>
-                            Built 6+ real-world projects
+                            Built 10+ real-world projects
                         </div>
                         <div class="quick-fact">
                             <span class="qf-dot"></span>
@@ -141,11 +143,11 @@
 
                     <div class="about-stats">
                         <div class="stat-item">
-                            <span class="stat-number">250+</span>
+                            <span class="stat-number">500+</span>
                             <span class="stat-label">DSA Problems</span>
                         </div>
                         <div class="stat-item">
-                            <span class="stat-number">6+</span>
+                            <span class="stat-number">10+</span>
                             <span class="stat-label">Projects</span>
                         </div>
                         <div class="stat-item">
@@ -163,6 +165,13 @@
                             <span class="tech-pill">Node.js</span>
                             <span class="tech-pill">MySQL</span>
                             <span class="tech-pill">Python</span>
+                            <span class="tech-pill">C</span>
+                            <span class="tech-pill">Java</span>
+                            <span class="tech-pill">HTML</span>
+                            <span class="tech-pill">CSS</span>
+                            <span class="tech-pill">Express.js</span>
+                            <span class="tech-pill">MongoDB</span>
+                            <span class="tech-pill">Git</span>
                         </div>
                     </div>
                 </div>
@@ -338,38 +347,101 @@
     <section class="projects" id="projects">
         <div class="container">
             <h2 class="section-title">Featured Projects</h2>
-            <p class="section-subtitle">Selected projects showcasing my work in AI, full-stack development, and machine learning</p>
-            
-            <!-- 
-            IMPORTANT: REPLACE PLACEHOLDER IMAGE FILES
-            
-            The files in /projects/ folder are currently placeholder text files.
-            You need to replace them with your actual project screenshots:
-            
-            1. Delete the current placeholder files in /projects/ folder
-            2. Add your real project screenshots with these exact names:
-               - insightx.png (InsightX AI screenshot)
-               - eamcet.png (EAMCET Predictor screenshot)  
-               - pawmatch.png (PawMatch screenshot)
-               - travellora.png (Travellora screenshot)
-               - fraud-detection.png (Fraud Detection screenshot)
-               - career-reboot.png (Career Reboot AI screenshot)
-            
-            Recommended specs: 1200x675px (16:9 aspect ratio), under 500KB
-            
-            Once you replace the placeholder files with real images, 
-            the background images will automatically appear!
-            -->
+            <p class="section-subtitle">Featured work in road safety, AI customer support, HR technology, and full-stack development</p>
             
             <div class="projects-grid">
-                <!-- Card 1 - InsightX AI (Strongest) -->
+                <!-- New featured projects -->
                 <div class="project-card">
+                    <div class="project-image" style="--img-color:#8b3542; background-image: url('strive.png')">
+                        <div class="project-img-inner">
+                            <span class="project-img-icon">🛡️</span>
+                            <span class="project-img-label">STRIVE</span>
+                        </div>
+                        <div class="project-number">#01</div>
+                    </div>
+                    <div class="project-header">
+                        <div class="project-title-row">
+                            <h3>STRIVE</h3>
+                        </div>
+                        <p class="project-subtitle">Spatio-Temporal Road Safety Intelligence</p>
+                    </div>
+                    <div class="project-body">
+                        <p>Built a safety-aware routing platform that combines historical crash data, live weather, and road-network analysis to score route risk. Explainable machine learning helps surface risk factors and safer route alternatives.</p>
+                        <div class="main-tech">
+                            <span class="main-tech-badge">Next.js</span>
+                            <span class="main-tech-badge">FastAPI</span>
+                            <span class="main-tech-badge">XGBoost</span>
+                            <span class="main-tech-badge">SHAP</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://strive-mocha.vercel.app/" class="btn-live" target="_blank" rel="noopener noreferrer">🔗 Live Demo</a>
+                        <a href="https://github.com/Priyanka-2027/STRIVE" class="btn-github" target="_blank" rel="noopener noreferrer">Code →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="--img-color:#4f39ff; background-image: url('customer-support-chatbot.png')">
+                        <div class="project-img-inner">
+                            <span class="project-img-icon">🤖</span>
+                            <span class="project-img-label">Customer Support Chatbot</span>
+                        </div>
+                        <div class="project-number">#02</div>
+                    </div>
+                    <div class="project-header">
+                        <div class="project-title-row">
+                            <h3>Customer Support Chatbot</h3>
+                        </div>
+                        <p class="project-subtitle">Document-Grounded AI Support</p>
+                    </div>
+                    <div class="project-body">
+                        <p>Created a RAG-powered support assistant that retrieves relevant passages from uploaded PDFs and uses Gemini to generate grounded answers. Includes authentication, conversation history, and runtime document uploads.</p>
+                        <div class="main-tech">
+                            <span class="main-tech-badge">React</span>
+                            <span class="main-tech-badge">FastAPI</span>
+                            <span class="main-tech-badge">Gemini</span>
+                            <span class="main-tech-badge">RAG</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/Priyanka-2027/customer-support-chatbot" class="btn-github" target="_blank" rel="noopener noreferrer">Code →</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="--img-color:#9333ea; background-image: url('hironix.png')">
+                        <div class="project-img-inner">
+                            <span class="project-img-icon">🏢</span>
+                            <span class="project-img-label">Hironix</span>
+                        </div>
+                        <div class="project-number">#03</div>
+                    </div>
+                    <div class="project-header">
+                        <div class="project-title-row">
+                            <h3>Hironix — HRM Platform</h3>
+                        </div>
+                        <p class="project-subtitle">Glassmorphic Workforce Management</p>
+                    </div>
+                    <div class="project-body">
+                        <p>Developed a dual-theme HR management platform with role-based onboarding and dedicated employee, manager, and admin experiences. Features workforce analytics, payroll visibility, and team workflows.</p>
+                        <div class="main-tech">
+                            <span class="main-tech-badge">React</span>
+                            <span class="main-tech-badge">Node.js</span>
+                            <span class="main-tech-badge">MongoDB</span>
+                            <span class="main-tech-badge">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://hironix.netlify.app/" class="btn-live" target="_blank" rel="noopener noreferrer">🔗 Live Demo</a>
+                        <a href="https://github.com/Priyanka-2027/HRM-WEB-TOOL" class="btn-github" target="_blank" rel="noopener noreferrer">Code →</a>
+                    </div>
+                </div>
+                <!-- Additional projects, revealed by Explore All Projects -->
+                <div class="project-card hidden-project">
                     <div class="project-image" style="--img-color:#a855f7; background-image: url('insightx.png')">
                         <div class="project-img-inner">
                             <span class="project-img-icon">🧠</span>
                             <span class="project-img-label">InsightX AI</span>
                         </div>
-                        <div class="project-number">#01</div>
+                        <div class="project-number">#04</div>
                     </div>
                     <div class="project-header">
                         <div class="project-title-row">
@@ -390,14 +462,13 @@
                         <a href="https://github.com/Priyanka-2027/InsightX" class="btn-github" target="_blank">Code →</a>
                     </div>
                 </div>
-                <!-- Card 2 - EAMCET Predictor -->
-                <div class="project-card">
+                <div class="project-card hidden-project">
                     <div class="project-image" style="--img-color:#00d4ff; background-image: url('eamcet.png')">
                         <div class="project-img-inner">
                             <span class="project-img-icon">🎓</span>
                             <span class="project-img-label">EAMCET Predictor</span>
                         </div>
-                        <div class="project-number">#02</div>
+                        <div class="project-number">#05</div>
                     </div>
                     <div class="project-header">
                         <div class="project-title-row">
@@ -417,14 +488,13 @@
                         <a href="https://github.com/Priyanka-2027/Eamcet_college_predictor" class="btn-github" target="_blank">Code →</a>
                     </div>
                 </div>
-                <!-- Card 3 - PawMatch -->
-                <div class="project-card">
+                <div class="project-card hidden-project">
                     <div class="project-image" style="--img-color:#ec4899; background-image: url('pawmatch.png')">
                         <div class="project-img-inner">
                             <span class="project-img-icon">🐾</span>
                             <span class="project-img-label">PawMatch</span>
                         </div>
-                        <div class="project-number">#03</div>
+                        <div class="project-number">#06</div>
                     </div>
                     <div class="project-header">
                         <div class="project-title-row">
@@ -451,7 +521,7 @@
                             <span class="project-img-icon">✈️</span>
                             <span class="project-img-label">Travellora</span>
                         </div>
-                        <div class="project-number">#04</div>
+                        <div class="project-number">#07</div>
                     </div>
                     <div class="project-header">
                         <div class="project-title-row">
@@ -478,7 +548,7 @@
                             <span class="project-img-icon">🛡</span>
                             <span class="project-img-label">Fraud Detection</span>
                         </div>
-                        <div class="project-number">#05</div>
+                        <div class="project-number">#08</div>
                     </div>
                     <div class="project-header">
                         <div class="project-title-row">
@@ -505,7 +575,7 @@
                             <span class="project-img-icon">🚀</span>
                             <span class="project-img-label">Career Reboot AI</span>
                         </div>
-                        <div class="project-number">#06</div>
+                        <div class="project-number">#09</div>
                     </div>
                     <div class="project-header">
                         <div class="project-title-row">
@@ -561,12 +631,13 @@
                     </a>
                 </div>
                 <div class="cert-card">
-                    <div class="cert-image" style="--cert-color:#f59e0b; background-image: url('aws-cloud-fundamentals.png')"></div>
+                    <div class="cert-image" style="--cert-color:#13aa52; background-image: url('mongodb-associate.png')"></div>
                     <div class="cert-content">
-                        <h3>AWS Cloud Fundamentals</h3>
-                        <p class="cert-meta">Scaler Topics • 2025</p>
+                        <h3>MongoDB Associate Developer</h3>
+                        <p class="cert-meta">MongoDB • April 2026</p>
+                        <p class="cert-desc">Certified in MongoDB development and data modeling</p>
                     </div>
-                    <a href="aws-cloud-fundamentals.png" class="cert-link" target="_blank">
+                    <a href="https://www.credly.com/go/m3wH5Oxd" class="cert-link" target="_blank">
                         View Certificate <span class="arrow">→</span>
                     </a>
                 </div>
@@ -604,13 +675,12 @@
                     </a>
                 </div>
                 <div class="cert-card hidden-cert">
-                    <div class="cert-image" style="--cert-color:#13aa52; background-image: url('mongodb-associate.png')"></div>
+                    <div class="cert-image" style="--cert-color:#f59e0b; background-image: url('aws-cloud-fundamentals.png')"></div>
                     <div class="cert-content">
-                        <h3>MongoDB Associate Developer</h3>
-                        <p class="cert-meta">MongoDB • April 2026</p>
-                        <p class="cert-desc">Certified in MongoDB development and data modeling</p>
+                        <h3>AWS Cloud Fundamentals</h3>
+                        <p class="cert-meta">Scaler Topics • 2025</p>
                     </div>
-                    <a href="https://www.credly.com/go/m3wH5Oxd" class="cert-link" target="_blank">
+                    <a href="aws-cloud-fundamentals.png" class="cert-link" target="_blank">
                         View Certificate <span class="arrow">→</span>
                     </a>
                 </div>
@@ -635,11 +705,11 @@
         </div>
     </section>
 
-    <!-- Coding Profiles Section -->
+    <!-- Profile Links Section -->
     <section class="coding-profiles" id="profiles">
         <div class="container">
-            <h2 class="section-title">Coding Profiles</h2>
-            <p class="section-subtitle">Platforms where I build and practice coding</p>
+            <h2 class="section-title">My Profiles</h2>
+            <p class="section-subtitle">Explore my code, problem-solving progress, and professional profile</p>
 
             <!-- Profile Cards Row -->
             <div class="profiles-grid">
@@ -657,6 +727,14 @@
                     <div class="profile-stats-img">
                         <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Priyanka-2027&theme=tokyonight" alt="GitHub Stats" loading="lazy"/>
                         <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Priyanka-2027&theme=tokyonight" alt="Top Languages" loading="lazy" style="margin-top:0.5rem;"/>
+                    </div>
+                    <div class="profile-insight github-insight">
+                        <span class="profile-insight-label">PROJECTS &amp; CONTRIBUTIONS</span>
+                        <p>Explore my repositories, project work, and coding activity.</p>
+                        <div class="profile-insight-tags">
+                            <span>Projects</span>
+                            <span>Contributions</span>
+                        </div>
                     </div>
                     <div class="profile-button">
                         <span class="button-text">View Profile</span>
@@ -678,12 +756,49 @@
                     <div class="profile-stats-img">
                         <img src="https://leetcard.jacoblin.cool/wtyBysvV3o?theme=dark&font=Nunito&ext=contest&border=0&radius=8" alt="LeetCode Stats" loading="lazy"/>
                     </div>
+                    <div class="profile-insight leetcode-insight">
+                        <span class="profile-insight-label">PROBLEM SOLVING</span>
+                        <p>Practice across algorithms, data structures, and contests.</p>
+                        <div class="profile-insight-tags">
+                            <span>Algorithms</span>
+                            <span>Contests</span>
+                        </div>
+                    </div>
                     <div class="profile-button">
                         <span class="button-text">View Profile</span>
                         <span class="button-arrow">→</span>
                     </div>
                 </a>
 
+                <a href="https://www.linkedin.com/in/priyanka-jakkampudi-222911323" target="_blank" rel="noopener noreferrer" class="profile-card linkedin-card">
+                    <div class="profile-card-top">
+                        <div class="profile-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </div>
+                        <div class="profile-card-title">
+                            <h3>LinkedIn</h3>
+                            <span class="profile-username">priyanka-jakkampudi</span>
+                        </div>
+                        <span class="profile-arrow">↗</span>
+                    </div>
+                    <div class="linkedin-preview">
+                        <img class="linkedin-profile-screenshot" src="linkedin-profile.png" alt="Priyanka Jakkampudi's LinkedIn profile">
+                    </div>
+                    <div class="linkedin-profile-details">
+                        <span class="linkedin-profile-status"><span aria-hidden="true"></span>Open to Work</span>
+                        <p class="linkedin-profile-headline">Aspiring Software Engineer</p>
+                        <p class="linkedin-profile-focus">AI/ML · Full-Stack Development · DSA</p>
+                        <div class="linkedin-profile-meta">
+                            <span>500+ connections</span>
+                            <span>SRM University, AP</span>
+                        </div>
+                    </div>
+                    <p class="linkedin-connection-note">Interested in connecting with developers, mentors, and recruiters to share ideas and explore meaningful software projects.</p>
+                    <div class="profile-button">
+                        <span class="button-text">View Profile</span>
+                        <span class="button-arrow">→</span>
+                    </div>
+                </a>
 
             </div>
 
@@ -819,7 +934,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261204-4"></script>
     <script src="chatbot-simple.js"></script>
 </body>
 </html>

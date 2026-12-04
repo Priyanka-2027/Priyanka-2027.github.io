@@ -953,19 +953,21 @@ section { padding: 5rem 0; position: relative; }
     box-shadow: 0 12px 40px rgba(0,212,255,0.2);
 }
 
-.profile-initials {
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--accent), var(--accent-purple));
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 2rem;
-    font-weight: 800;
-    color: white;
-    margin: 0 auto 1rem;
-    box-shadow: 0 0 0 4px rgba(0,212,255,0.15), 0 0 20px rgba(0,212,255,0.2);
+.profile-photo-frame {
+    width: 100%;
+    height: 270px;
+    margin: 0 auto 1.25rem;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+}
+
+.profile-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 70%;
 }
 
 .profile-name {
@@ -1507,12 +1509,15 @@ section { padding: 5rem 0; position: relative; }
 }
 
 /* Per-card accent colors */
-.project-card:nth-child(1) { --card-color: #00d4ff; }
-.project-card:nth-child(2) { --card-color: #a855f7; }
-.project-card:nth-child(3) { --card-color: #10b981; }
-.project-card:nth-child(4) { --card-color: #f59e0b; }
-.project-card:nth-child(5) { --card-color: #ec4899; }
-.project-card:nth-child(6) { --card-color: #3b82f6; }
+.project-card:nth-child(1) { --card-color: #8b3542; }
+.project-card:nth-child(2) { --card-color: #4f39ff; }
+.project-card:nth-child(3) { --card-color: #9333ea; }
+.project-card:nth-child(4) { --card-color: #00d4ff; }
+.project-card:nth-child(5) { --card-color: #a855f7; }
+.project-card:nth-child(6) { --card-color: #10b981; }
+.project-card:nth-child(7) { --card-color: #f59e0b; }
+.project-card:nth-child(8) { --card-color: #ec4899; }
+.project-card:nth-child(9) { --card-color: #3b82f6; }
 
 .main-tech-badge {
     background: color-mix(in srgb, var(--card-color, #00d4ff) 15%, transparent);
@@ -1722,10 +1727,10 @@ section { padding: 5rem 0; position: relative; }
    ============================================================ */
 .profiles-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 2rem;
     margin-bottom: 3rem;
-    max-width: 800px;
+    max-width: 1100px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -1748,6 +1753,135 @@ section { padding: 5rem 0; position: relative; }
 
 .github-card   { border-left-color: rgba(255,255,255,0.5); }
 .leetcode-card { border-left-color: #ffa116; }
+.linkedin-card { border-left-color: #0a66c2; }
+
+.linkedin-preview {
+    margin: 0.5rem 0 1rem;
+    border: 1px solid rgba(10,102,194,0.25);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.linkedin-profile-screenshot {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.linkedin-profile-details {
+    display: grid;
+    gap: 0.35rem;
+    margin-bottom: 1rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid rgba(10,102,194,0.2);
+    border-radius: 10px;
+    background: rgba(10,102,194,0.06);
+    position: relative;
+    z-index: 1;
+}
+
+.linkedin-profile-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: #72d6a0;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.linkedin-profile-status span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.linkedin-profile-headline {
+    margin: 0;
+    color: var(--text);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.linkedin-profile-focus,
+.linkedin-profile-meta {
+    margin: 0;
+    color: var(--text-dimmer);
+    font-size: 0.72rem;
+    line-height: 1.5;
+}
+
+.linkedin-profile-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.75rem;
+    padding-top: 0.35rem;
+    border-top: 1px solid rgba(10,102,194,0.16);
+}
+
+.linkedin-connection-note {
+    margin: 0 0 1rem;
+    padding-left: 0.75rem;
+    border-left: 2px solid rgba(10,102,194,0.55);
+    color: var(--text-dim);
+    font-size: 0.75rem;
+    line-height: 1.55;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-insight {
+    display: grid;
+    gap: 0.35rem;
+    margin: 0.1rem 0 1rem;
+    padding: 0.8rem 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    background: rgba(255,255,255,0.03);
+    position: relative;
+    z-index: 1;
+}
+
+.profile-insight-label {
+    color: var(--text-dim);
+    font-size: 0.64rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.profile-insight p {
+    margin: 0;
+    color: var(--text-dimmer);
+    font-size: 0.72rem;
+    line-height: 1.5;
+}
+
+.profile-insight-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.profile-insight-tags span {
+    padding: 0.2rem 0.45rem;
+    border-radius: 999px;
+    background: rgba(255,255,255,0.06);
+    color: var(--text-dimmer);
+    font-size: 0.62rem;
+}
+
+.github-insight {
+    border-color: rgba(255,255,255,0.14);
+}
+
+.leetcode-insight {
+    border-color: rgba(255,161,22,0.22);
+    background: rgba(255,161,22,0.04);
+}
+
+.leetcode-insight .profile-insight-label {
+    color: #ffa116;
+}
 
 /* Background image overlay */
 .profile-card[style*="background-image"]::before {
@@ -2041,7 +2175,7 @@ section { padding: 5rem 0; position: relative; }
     display: grid;
     grid-template-columns: 1fr 1.4fr;
     gap: 2rem;
-    align-items: start;
+    align-items: stretch;
     width: 100%;
 }
 
@@ -2478,12 +2612,16 @@ section { padding: 5rem 0; position: relative; }
 
     .hero-buttons {
         flex-direction: column;
-        align-items: stretch;
+        align-items: center;
         width: 100%;
         gap: 0.85rem;
     }
 
-    .hero-buttons a { width: 100%; justify-content: center; }
+    .hero-buttons a {
+        width: 100%;
+        max-width: 14rem;
+        justify-content: center;
+    }
 
     /* About */
     .about-content {
@@ -3038,18 +3176,6 @@ section { padding: 5rem 0; position: relative; }
 /* Smooth scroll behavior for all elements */
 * {
     scroll-behavior: smooth;
-}
-
-/* Add shimmer effect to profile initials */
-@keyframes shimmer {
-    0% { background-position: -100% 0; }
-    100% { background-position: 200% 0; }
-}
-
-.profile-initials {
-    background: linear-gradient(90deg, var(--accent) 0%, var(--accent-purple) 50%, var(--accent) 100%);
-    background-size: 200% 100%;
-    animation: shimmer 3s linear infinite;
 }
 
 /* Stagger animation for grid items */

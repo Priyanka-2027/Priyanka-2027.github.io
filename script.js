@@ -63,7 +63,8 @@ if (canvas) {
     }
     resizeCanvas();
 
-    const stars = Array.from({ length: 300 }, () => ({
+    const getStarCount = () => window.innerWidth <= 768 ? 250 : 750;
+    const createStar = () => ({
         x: Math.random() * canvas.width,
         y: Math.random() * canvas.height,
         size: Math.random() * 2,
@@ -71,7 +72,8 @@ if (canvas) {
         speedY: (Math.random() - 0.5) * 0.8,
         opacity: Math.random() * 0.6 + 0.1,
         twinkleSpeed: (Math.random() * 0.015) + 0.003
-    }));
+    });
+    let stars = Array.from({ length: getStarCount() }, createStar);
 
     function animateStars() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -106,6 +108,9 @@ if (canvas) {
 
     window.addEventListener('resize', () => {
         resizeCanvas();
+        if (stars.length !== getStarCount()) {
+            stars = Array.from({ length: getStarCount() }, createStar);
+        }
         // Redistribute stars on resize
         stars.forEach(s => {
             if (s.x > canvas.width) s.x = Math.random() * canvas.width;

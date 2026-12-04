@@ -355,7 +355,7 @@
 
         if (m.includes('who') || m.includes('about') || m.includes('priyanka') || m.includes('👤')) {
             return {
-                text: "I'm <strong>Priyanka Jakkampudi</strong>, a <strong>Full Stack Developer & AI/ML Enthusiast</strong> pursuing B.Tech Computer Science at SRM University AP.<br><br>I've built 6+ real-world projects, solved 250+ DSA problems on LeetCode, and completed a Full Stack Developer internship at Edubot Technologies. I'm actively seeking software engineering opportunities!",
+                text: "I'm <strong>Priyanka Jakkampudi</strong>, a <strong>Full Stack Developer & AI/ML Enthusiast</strong> pursuing B.Tech Computer Science at SRM University AP.<br><br>I've built 10+ real-world projects, solved 500+ DSA problems across LeetCode (350+) and GeeksforGeeks (150+), and completed a Full Stack Developer internship at Edubot Technologies. I'm actively seeking software engineering opportunities!",
                 suggestions: ["💻 Projects", "🛠️ Skills", "💼 Experience", "📧 Contact"]
             };
         }

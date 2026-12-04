@@ -417,7 +417,7 @@ class PortfolioChatbot {
 
 I'm passionate about building scalable web applications and AI/ML solutions. I've completed a Full Stack Developer internship and built 6+ real-world projects including an AI medical imaging platform with 98% accuracy!
 
-I've solved 250+ DSA problems on LeetCode and am actively seeking software engineering opportunities.`,
+I've solved 500+ DSA problems across LeetCode (350+) and GeeksforGeeks (150+) and am actively seeking software engineering opportunities.`,
                 suggestions: ["💻 View Projects", "🛠️ Technical Skills", "💼 Work Experience", "📧 Contact Info"]
             };
         }
