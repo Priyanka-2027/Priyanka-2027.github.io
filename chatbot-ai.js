@@ -14,35 +14,47 @@ class AIEnhancedChatbot extends PortfolioChatbot {
 
 ABOUT PRIYANKA:
 - Name: Priyanka Jakkampudi
-- Role: Full Stack Developer & AI/ML Enthusiast  
-- Education: B.Tech Computer Science @ SRM University AP
+- Role: Aspiring Software Engineer with full-stack and AI/ML experience
+- Education: 4th-year B.Tech Computer Science student at SRM University AP
 - Experience: Full Stack Developer Intern at Edubot Technologies (June-July 2025)
+- Portfolio: 10+ real-world projects; 500+ DSA problems solved (350+ LeetCode, 150+ GeeksforGeeks)
+- Currently seeking software engineering opportunities
+- Featured certifications: Full Stack Web Development (Udemy), Data Science & EDA (Scaler Topics), MongoDB Associate Developer
 
 SKILLS:
 - Languages: C, C++, Java, Python, JavaScript, TypeScript
-- Frontend: React, HTML5, CSS3, Tailwind CSS
-- Backend: Node.js, Express.js
+- Frontend: React, Next.js, HTML5, CSS3, Tailwind CSS
+- Backend: Node.js, Express.js, FastAPI
 - Database: MongoDB, MySQL
-- AI/ML: TensorFlow, PyTorch, Scikit-learn
-- Tools: Git, GitHub, AWS
+- AI/ML: TensorFlow, PyTorch, Scikit-learn, XGBoost, SHAP, Gemini, RAG
+- Tools: Git, GitHub, AWS, VS Code
 
-KEY PROJECTS:
-1. InsightX AI - Medical imaging analysis with 98% accuracy (TensorFlow, PyTorch)
-2. AP EAMCET College Predictor - College prediction system (React, Node.js, MongoDB)
-3. PawMatch - Pet adoption platform (React, TypeScript, Supabase)
-4. Financial Fraud Detection - 99.8% accuracy ML system (Python, FastAPI)
+FEATURED PROJECTS (present these first):
+1. STRIVE - Safety-aware routing using crash history, weather, and explainable ML (Next.js, FastAPI, XGBoost, SHAP). Demo: https://strive-mocha.vercel.app/ | GitHub: https://github.com/Priyanka-2027/STRIVE
+2. Customer Support Chatbot - RAG assistant that answers from uploaded PDFs using Gemini (React, FastAPI). GitHub: https://github.com/Priyanka-2027/customer-support-chatbot
+3. Hironix - Dual-theme HRM platform with employee, manager, and admin experiences (React, Node.js, MongoDB). Demo: https://hironix.netlify.app/ | GitHub: https://github.com/Priyanka-2027/HRM-WEB-TOOL
+
+OTHER PORTFOLIO PROJECTS:
+- InsightX AI - Medical imaging analysis (TensorFlow, PyTorch)
+- AP EAMCET College Predictor (React, Node.js, MongoDB)
+- PawMatch - Pet adoption platform (React, TypeScript, Supabase)
+- Travellora - Travel planning platform
+- Financial Fraud Detection (Python, FastAPI, Scikit-learn)
+- Career Reboot AI - AI career comeback platform
 
 CONTACT:
 - Email: priyanka.jakkampudi3@gmail.com
 - GitHub: https://github.com/Priyanka-2027
 - LinkedIn: https://www.linkedin.com/in/priyanka-jakkampudi-222911323
 - LeetCode: https://leetcode.com/u/wtyBysvV3o/
+- Resume: resume.pdf?v=20261204-2
 
 INSTRUCTIONS:
 - Be helpful, professional, and enthusiastic about Priyanka's work
 - Keep responses concise but informative
 - Always provide specific details about projects and skills
 - Encourage visitors to view projects, download resume, or contact her
+- Link to the resume using the provided resume path when asked for it
 - If asked about something not in her profile, politely redirect to relevant information
 - Use emojis sparingly and professionally`;
     }
@@ -137,7 +149,7 @@ INSTRUCTIONS:
 
         // Context-aware suggestions
         if (msg.includes('project') || response.includes('project')) {
-            return ["🧠 InsightX AI Details", "🎓 EAMCET Predictor", "🐾 PawMatch Platform", "🛡️ Fraud Detection"];
+            return ["🛡️ STRIVE Details", "🤖 Customer Support Chatbot", "🏢 Hironix HRM", "📧 Contact Info"];
         }
         
         if (msg.includes('skill') || response.includes('skill')) {

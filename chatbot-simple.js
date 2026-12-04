@@ -3,13 +3,13 @@
     // ── Data ──────────────────────────────────────────────────
     var DATA = {
         name: "Priyanka Jakkampudi",
-        role: "Full Stack Developer & AI/ML Enthusiast",
-        education: "B.Tech Computer Science @ SRM University AP",
+        role: "Aspiring Software Engineer with Full-Stack and AI/ML experience",
+        education: "4th-year B.Tech Computer Science student @ SRM University AP",
         email: "priyanka.jakkampudi3@gmail.com",
         github: "https://github.com/Priyanka-2027",
         linkedin: "https://www.linkedin.com/in/priyanka-jakkampudi-222911323",
         leetcode: "https://leetcode.com/u/wtyBysvV3o/",
-        resume: "resume.pdf"
+        resume: "resume.pdf?v=20261204-2"
     };
 
     var isOpen = false;
@@ -355,22 +355,22 @@
 
         if (m.includes('who') || m.includes('about') || m.includes('priyanka') || m.includes('👤')) {
             return {
-                text: "I'm <strong>Priyanka Jakkampudi</strong>, a <strong>Full Stack Developer & AI/ML Enthusiast</strong> pursuing B.Tech Computer Science at SRM University AP.<br><br>I've built 10+ real-world projects, solved 500+ DSA problems across LeetCode (350+) and GeeksforGeeks (150+), and completed a Full Stack Developer internship at Edubot Technologies. I'm actively seeking software engineering opportunities!",
+                text: "I'm <strong>Priyanka Jakkampudi</strong>, a <strong>4th-year B.Tech Computer Science student at SRM University AP</strong> and an aspiring software engineer with full-stack and AI/ML experience.<br><br>I've built 10+ real-world projects, solved 500+ DSA problems across LeetCode (350+) and GeeksforGeeks (150+), and completed a Full Stack Developer internship at Edubot Technologies. I'm actively seeking software engineering opportunities!",
                 suggestions: ["💻 Projects", "🛠️ Skills", "💼 Experience", "📧 Contact"]
             };
         }
 
         if (m.includes('skill') || m.includes('tech') || m.includes('🛠️')) {
             return {
-                text: "<strong>🛠️ Technical Skills</strong><br><br><strong>Languages:</strong> C, C++, Java, Python, JavaScript, TypeScript<br><strong>Frontend:</strong> React, HTML5, CSS3, Tailwind CSS<br><strong>Backend:</strong> Node.js, Express.js<br><strong>Database:</strong> MongoDB, MySQL<br><strong>AI/ML:</strong> TensorFlow, PyTorch, Scikit-learn<br><strong>Tools:</strong> Git, GitHub, AWS",
+                text: "<strong>🛠️ Technical Skills</strong><br><br><strong>Languages:</strong> C, C++, Java, Python, JavaScript, TypeScript<br><strong>Frontend:</strong> React, Next.js, HTML5, CSS3, Tailwind CSS<br><strong>Backend:</strong> Node.js, Express.js, FastAPI<br><strong>Database:</strong> MongoDB, MySQL<br><strong>AI/ML:</strong> TensorFlow, PyTorch, Scikit-learn, XGBoost, SHAP, Gemini, RAG<br><strong>Tools:</strong> Git, GitHub, AWS, VS Code",
                 suggestions: ["💻 Projects", "💼 Experience", "🏆 Certifications"]
             };
         }
 
         if (m.includes('project') || m.includes('built') || m.includes('💻')) {
             return {
-                text: "<strong>🚀 Featured Projects</strong><br><br>🧠 <strong>InsightX AI</strong> – Medical imaging analysis with 98% accuracy (TensorFlow, PyTorch)<br><br>🎓 <strong>EAMCET Predictor</strong> – College prediction for 1000+ rank scenarios (React, Node.js, MongoDB)<br><br>🐾 <strong>PawMatch</strong> – Full-stack pet adoption platform (React, TypeScript, Supabase)<br><br>🛡️ <strong>Fraud Detection</strong> – ML system with 99.8% accuracy (Python, FastAPI)",
-                suggestions: ["🧠 InsightX Details", "📧 Contact", "📄 Resume"]
+                text: "<strong>🚀 Featured Projects</strong><br><br>🛡️ <strong>STRIVE</strong> – Road-safety routing that combines crash history, weather, and explainable ML (Next.js, FastAPI, XGBoost, SHAP) · <a href='https://strive-mocha.vercel.app/' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>Live Demo</a> · <a href='https://github.com/Priyanka-2027/STRIVE' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>GitHub</a><br><br>🤖 <strong>Customer Support Chatbot</strong> – RAG assistant that answers from uploaded PDFs using Gemini (React, FastAPI) · <a href='https://github.com/Priyanka-2027/customer-support-chatbot' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>GitHub</a><br><br>🏢 <strong>Hironix HRM</strong> – Dual-theme workforce platform with employee, manager, and admin experiences (React, Node.js, MongoDB) · <a href='https://hironix.netlify.app/' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>Live Demo</a> · <a href='https://github.com/Priyanka-2027/HRM-WEB-TOOL' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>GitHub</a><br><br>More projects include InsightX AI, AP EAMCET College Predictor, PawMatch, Travellora, Financial Fraud Detection, and Career Reboot AI.",
+                suggestions: ["🛡️ STRIVE Details", "🤖 Customer Support Chatbot", "🏢 Hironix HRM", "📄 Resume"]
             };
         }
 
@@ -397,15 +397,36 @@
 
         if (m.includes('certification') || m.includes('🏆')) {
             return {
-                text: "<strong>🏆 Certifications</strong><br><br>• Full Stack Web Development – Udemy (2025)<br>• Data Science & EDA – Scaler Topics (2025)<br>• AWS Cloud Fundamentals – Scaler Topics (2025)<br>• MERN Full Stack Internship – Edubot Technologies (2025)<br>• Oracle Certified Professional: Java SE 17 – Oracle University (2026)<br>• Node JS Certification Course – Scaler Topics (April 2026)<br>• SAP Certified Generative AI Developer – SAP (May 2026)<br>• MongoDB Associate Developer – MongoDB (April 2026)",
+                text: "<strong>🏆 Certifications</strong><br><br>• Full Stack Web Development – Udemy (2025)<br>• Data Science & EDA – Scaler Topics (2025)<br>• MongoDB Associate Developer – MongoDB (April 2026)<br>• AWS Cloud Fundamentals – Scaler Topics (2025)<br>• MERN Full Stack Internship – Edubot Technologies (2025)<br>• Oracle Certified Professional: Java SE 17 – Oracle University (2026)<br>• Node JS Certification Course – Scaler Topics (April 2026)<br>• SAP Certified Generative AI Developer – SAP (May 2026)",
                 suggestions: ["💻 Projects", "🛠️ Skills", "📧 Contact"]
+            };
+        }
+
+        if (m.includes('strive') || m.includes('road safety') || m.includes('routing') || m.includes('🛡️')) {
+            return {
+                text: "🛡️ <strong>STRIVE — Spatio-Temporal Road Safety Intelligence</strong><br><br>A safety-aware routing platform that combines historical crash data, live weather, and road-network analysis to score route risk. Explainable ML highlights risk factors and safer route alternatives.<br><br><strong>Tech:</strong> Next.js, FastAPI, XGBoost, SHAP<br><br><a href='https://strive-mocha.vercel.app/' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>🔗 Live Demo</a> · <a href='https://github.com/Priyanka-2027/STRIVE' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>GitHub</a>",
+                suggestions: ["🤖 Customer Support Chatbot", "🏢 Hironix HRM", "💻 All Projects"]
+            };
+        }
+
+        if (m.includes('customer support') || m.includes('chatbot') || m.includes('rag') || m.includes('gemini') || m.includes('🤖')) {
+            return {
+                text: "🤖 <strong>Customer Support Chatbot</strong><br><br>A document-grounded support assistant that retrieves relevant passages from uploaded PDFs and uses Gemini to generate grounded answers. It includes authentication, conversation history, and runtime document uploads.<br><br><strong>Tech:</strong> React, FastAPI, Gemini, RAG<br><br><a href='https://github.com/Priyanka-2027/customer-support-chatbot' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>🔗 GitHub Repository</a>",
+                suggestions: ["🛡️ STRIVE", "🏢 Hironix HRM", "💻 All Projects"]
+            };
+        }
+
+        if (m.includes('hironix') || m.includes('hrm') || m.includes('🏢')) {
+            return {
+                text: "🏢 <strong>Hironix — HRM Platform</strong><br><br>A dual-theme human resource platform with role-specific onboarding and dedicated employee, manager, and admin experiences. Includes workforce analytics and team workflows.<br><br><strong>Tech:</strong> React, Node.js, MongoDB, Tailwind CSS<br><br><a href='https://hironix.netlify.app/' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>🔗 Live Demo</a> · <a href='https://github.com/Priyanka-2027/HRM-WEB-TOOL' target='_blank' rel='noopener noreferrer' style='color:#00d4ff'>GitHub</a>",
+                suggestions: ["🛡️ STRIVE", "🤖 Customer Support Chatbot", "💻 All Projects"]
             };
         }
 
         if (m.includes('insightx') || m.includes('medical') || m.includes('🧠')) {
             return {
                 text: "🧠 <strong>InsightX AI</strong><br><br>Medical imaging analysis platform detecting abnormalities from MRI, X-ray & CT scans with <strong>98% accuracy</strong>.<br><br>• EfficientNet & DenseNet deep learning models<br>• Processes 3 imaging modalities in real-time<br>• Flask-based web interface<br><br><a href='https://chanu716.github.io/InsightX/' target='_blank' style='color:#00d4ff'>🔗 Live Demo</a> · <a href='https://github.com/Priyanka-2027/InsightX' target='_blank' style='color:#00d4ff'>GitHub</a>",
-                suggestions: ["🐾 PawMatch", "🛡️ Fraud Detection", "🎓 EAMCET", "📧 Contact"]
+                suggestions: ["🛡️ STRIVE", "🤖 Customer Support Chatbot", "🏢 Hironix HRM", "📧 Contact"]
             };
         }
 

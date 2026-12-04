@@ -12,27 +12,48 @@ class PortfolioChatbot {
         // Personal data for responses
         this.personalData = {
             name: "Priyanka Jakkampudi",
-            role: "Full Stack Developer & AI/ML Enthusiast",
-            education: "B.Tech Computer Science @ SRM University AP",
+            role: "Aspiring Software Engineer with Full-Stack and AI/ML experience",
+            education: "4th-year B.Tech Computer Science student at SRM University AP",
             email: "priyanka.jakkampudi3@gmail.com",
             github: "https://github.com/Priyanka-2027",
             linkedin: "https://www.linkedin.com/in/priyanka-jakkampudi-222911323",
             leetcode: "https://leetcode.com/u/wtyBysvV3o/",
-            resume: "resume.pdf",
+            resume: "resume.pdf?v=20261204-2",
             skills: {
                 languages: ["C", "C++", "Java", "Python", "JavaScript", "TypeScript"],
-                frontend: ["React", "HTML5", "CSS3", "Tailwind CSS"],
-                backend: ["Node.js", "Express.js"],
+                frontend: ["React", "Next.js", "HTML5", "CSS3", "Tailwind CSS"],
+                backend: ["Node.js", "Express.js", "FastAPI"],
                 database: ["MongoDB", "MySQL"],
-                aiml: ["TensorFlow", "PyTorch", "Scikit-learn", "NumPy", "Pandas"],
+                aiml: ["TensorFlow", "PyTorch", "Scikit-learn", "XGBoost", "SHAP", "Gemini", "RAG"],
                 tools: ["Git", "GitHub", "AWS", "VS Code"]
             },
             projects: [
                 {
+                    name: "STRIVE",
+                    description: "Safety-aware routing platform that combines crash history, live weather, and explainable ML to score route risk",
+                    tech: ["Next.js", "FastAPI", "XGBoost", "SHAP"],
+                    link: "https://github.com/Priyanka-2027/STRIVE",
+                    demo: "https://strive-mocha.vercel.app/"
+                },
+                {
+                    name: "Customer Support Chatbot",
+                    description: "RAG-powered support assistant that answers questions from uploaded PDFs using Gemini",
+                    tech: ["React", "FastAPI", "Gemini", "RAG"],
+                    link: "https://github.com/Priyanka-2027/customer-support-chatbot"
+                },
+                {
+                    name: "Hironix HRM Platform",
+                    description: "Dual-theme HR management platform with role-specific employee, manager, and admin experiences",
+                    tech: ["React", "Node.js", "MongoDB", "Tailwind CSS"],
+                    link: "https://github.com/Priyanka-2027/HRM-WEB-TOOL",
+                    demo: "https://hironix.netlify.app/"
+                },
+                {
                     name: "InsightX AI",
                     description: "Medical imaging analysis platform with 98% accuracy using deep learning",
                     tech: ["TensorFlow", "PyTorch", "Flask"],
-                    link: "https://github.com/Priyanka-2027/InsightX"
+                    link: "https://github.com/Priyanka-2027/InsightX",
+                    demo: "https://chanu716.github.io/InsightX/"
                 },
                 {
                     name: "AP EAMCET College Predictor",
@@ -41,16 +62,28 @@ class PortfolioChatbot {
                     link: "https://github.com/Priyanka-2027/Eamcet_college_predictor"
                 },
                 {
-                    name: "PawMatch - Pet Adoption Platform",
+                    name: "PawMatch - Pet Adoption",
                     description: "Full-stack platform connecting shelters with adopters",
                     tech: ["React", "TypeScript", "Supabase"],
                     link: "https://github.com/Priyanka-2027/Pet-Adoption-Platform"
+                },
+                {
+                    name: "Travellora",
+                    description: "Travel planning platform with destination discovery, Leaflet maps, and trip management",
+                    tech: ["React", "Leaflet", "Tailwind CSS"],
+                    link: "https://github.com/Priyanka-2027/Travellora-trip_planner_app-"
                 },
                 {
                     name: "Financial Fraud Detection",
                     description: "ML system achieving 99.8% accuracy in fraud detection",
                     tech: ["Python", "FastAPI", "Scikit-learn"],
                     link: "https://github.com/Priyanka-2027/Fraud_detecion_using_RandomForest"
+                },
+                {
+                    name: "Career Reboot AI",
+                    description: "AI career comeback platform with skill-gap analysis, learning roadmaps, and mentor matching",
+                    tech: ["React", "TypeScript", "Tailwind CSS"],
+                    link: "https://github.com/Priyanka-2027/career-reboot-ai"
                 }
             ],
             experience: {
@@ -413,9 +446,9 @@ class PortfolioChatbot {
         // Introduction & About
         if (msg.includes('who') || msg.includes('about') || msg.includes('priyanka') || msg.includes('👤')) {
             return {
-                text: `I'm ${this.personalData.name}, a ${this.personalData.role} currently pursuing ${this.personalData.education}. 
+                text: `I'm ${this.personalData.name}, an ${this.personalData.role}. I'm a ${this.personalData.education}.
 
-I'm passionate about building scalable web applications and AI/ML solutions. I've completed a Full Stack Developer internship and built 6+ real-world projects including an AI medical imaging platform with 98% accuracy!
+I'm passionate about building scalable web applications and AI/ML solutions. I've completed a Full Stack Developer internship at Edubot Technologies and built 10+ real-world projects, including road-safety intelligence, document-grounded AI support, and an HRM platform.
 
 I've solved 500+ DSA problems across LeetCode (350+) and GeeksforGeeks (150+) and am actively seeking software engineering opportunities.`,
                 suggestions: ["💻 View Projects", "🛠️ Technical Skills", "💼 Work Experience", "📧 Contact Info"]
@@ -451,16 +484,16 @@ I'm particularly strong in full-stack MERN development and have hands-on experie
                 `**${index + 1}. ${project.name}**
 ${project.description}
 *Tech Stack:* ${project.tech.join(', ')}
-🔗 [View Project](${project.link})`
+🔗 [GitHub](${project.link})${project.demo ? ` · [Live Demo](${project.demo})` : ''}`
             ).join('\n\n');
             
             return {
-                text: `Here are my featured projects:
+                text: `Here are my portfolio projects, with the three featured projects first:
 
 ${projectsText}
 
-Each project demonstrates different aspects of my skills - from AI/ML to full-stack development. Would you like to know more about any specific project?`,
-                suggestions: ["🧠 InsightX AI Details", "🎓 EAMCET Predictor", "🐾 PawMatch Platform", "🛡️ Fraud Detection"]
+Each project demonstrates different aspects of my skills, from AI/ML to full-stack development. Would you like details about one of the featured projects?`,
+                suggestions: ["🛡️ STRIVE Details", "🤖 Customer Support Chatbot", "🏢 Hironix HRM", "📧 Contact Info"]
             };
         }
         
@@ -524,12 +557,12 @@ Would you like me to highlight any specific section?`,
 
 • **Full Stack Web Development** - Udemy (2025)
 • **Data Science & EDA** - Scaler Topics (2025)  
+• **MongoDB Associate Developer** - MongoDB (April 2026)
 • **AWS Cloud Fundamentals** - Scaler Topics (2025)
 • **MERN Full Stack Web Development Internship** - Edubot Technologies (2025)
 • **Oracle Certified Professional: Java SE 17** - Oracle University (2026)
 • **Node JS Certification Course** - Scaler Topics (April 2026)
 • **SAP Certified Generative AI Developer** - SAP (May 2026)
-• **MongoDB Associate Developer** - MongoDB (April 2026)
 
 These certifications complement my hands-on project experience and demonstrate my commitment to continuous learning in web development, cloud technologies, and AI.`,
                 suggestions: ["💻 View Projects", "🛠️ Technical Skills", "💼 Work Experience"]
@@ -537,6 +570,45 @@ These certifications complement my hands-on project experience and demonstrate m
         }
         
         // Specific project details
+        if (msg.includes('strive') || msg.includes('road safety') || msg.includes('routing') || msg.includes('🛡️')) {
+            return {
+                text: `🛡️ **STRIVE - Road Safety Intelligence**
+
+A safety-aware routing platform that combines historical crash data, live weather, and road-network analysis to score route risk. Explainable ML highlights risk factors and safer route alternatives.
+
+**Tech Stack:** Next.js, FastAPI, XGBoost, SHAP
+
+🔗 [Live Demo](https://strive-mocha.vercel.app/) | [GitHub](https://github.com/Priyanka-2027/STRIVE)`,
+                suggestions: ["🤖 Customer Support Chatbot", "🏢 Hironix HRM", "💻 View Projects"]
+            };
+        }
+
+        if (msg.includes('customer support') || msg.includes('chatbot') || msg.includes('rag') || msg.includes('gemini') || msg.includes('🤖')) {
+            return {
+                text: `🤖 **Customer Support Chatbot**
+
+A document-grounded support assistant that retrieves relevant passages from uploaded PDFs and uses Gemini to generate grounded answers. It includes authentication, conversation history, and runtime document uploads.
+
+**Tech Stack:** React, FastAPI, Gemini, RAG
+
+🔗 [GitHub Repository](https://github.com/Priyanka-2027/customer-support-chatbot)`,
+                suggestions: ["🛡️ STRIVE", "🏢 Hironix HRM", "💻 View Projects"]
+            };
+        }
+
+        if (msg.includes('hironix') || msg.includes('hrm') || msg.includes('🏢')) {
+            return {
+                text: `🏢 **Hironix - HRM Platform**
+
+A dual-theme human resource platform with role-specific onboarding and dedicated employee, manager, and admin experiences, plus workforce analytics and team workflows.
+
+**Tech Stack:** React, Node.js, MongoDB, Tailwind CSS
+
+🔗 [Live Demo](https://hironix.netlify.app/) | [GitHub](https://github.com/Priyanka-2027/HRM-WEB-TOOL)`,
+                suggestions: ["🛡️ STRIVE", "🤖 Customer Support Chatbot", "💻 View Projects"]
+            };
+        }
+
         if (msg.includes('insightx') || msg.includes('medical') || msg.includes('🧠')) {
             return {
                 text: `🧠 **InsightX AI - Medical Imaging Analysis Platform**
@@ -554,7 +626,7 @@ This is my flagship AI project that detects medical abnormalities from MRI, X-ra
 🔗 [Live Demo](https://chanu716.github.io/InsightX/) | [GitHub](https://github.com/Priyanka-2027/InsightX)
 
 This project showcases my deep learning expertise and ability to solve real-world healthcare problems.`,
-                suggestions: ["🎓 EAMCET Predictor", "🐾 PawMatch Platform", "🛡️ Fraud Detection", "🛠️ All Skills"]
+                suggestions: ["🛡️ STRIVE", "🤖 Customer Support Chatbot", "🏢 Hironix HRM", "📧 Contact Info"]
             };
         }
         
